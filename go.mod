@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/USA-RedDragon/configulator/v2 v2.6.0
 	github.com/coder/websocket v1.8.15
-	github.com/eclipse/paho.golang v0.23.0
+	github.com/eclipse/paho.golang v0.24.0
 	github.com/goccy/go-yaml v1.19.2
 	github.com/lmittmann/tint v1.2.1
 	github.com/soniakeys/meeus/v3 v3.0.1
@@ -13,7 +13,7 @@ require (
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
 	github.com/ztrue/shutdown v0.1.1
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.63.0
 )
 
 require (
